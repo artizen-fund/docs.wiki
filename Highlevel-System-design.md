@@ -30,7 +30,7 @@ Artizen system must meet the following requirements:
 * **GraphQL API**: This service plays a central role in orchestrating the off-chain logic of the system. It protects the database by assigning user roles and calls serverless functions via data resolvers.  
 Hasura provides an open-sourced GraphQL framework and a paid cloud dashboard.
 
-* **SSL, DND and DDoS protection**: Cloudflare handles platfrom traffic and prevents potential attackers with its security layer
+* **Client SSL, DNS and DDoS protection**: Cloudflare handles platfrom traffic and prevents potential attackers with its security layer
 
 * **Blockchain and Smart contracts**: On-chain logic runs on this chain, and smart contracts are written with Solidity. 
 
