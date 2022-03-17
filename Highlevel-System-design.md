@@ -1,5 +1,3 @@
-Artizen Highlevel System design
-
 ## Requirements and Goals of the System:
 Artizen system must meet the following requirements:
 
