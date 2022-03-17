@@ -36,7 +36,7 @@ Hasura provides an open-sourced GraphQL framework and a paid cloud dashboard.
 
 * **Server logic**: AWS Lambda functions provide server services to the GraphQL client. 
 
-* **Database** Data is stored in an AWS RDS PostgreSQL database.  
+* **Database**: Data is stored in an AWS RDS PostgreSQL database.  
 
 * **Images DNS**: Images for the client are stored, transformed,  cached and delivered via Cloudinary API
 
@@ -44,7 +44,7 @@ Hasura provides an open-sourced GraphQL framework and a paid cloud dashboard.
 
 * **User authentification and crypto wallet**: Magic.link provides simple user signups and crypto wallets without passwords.
 
-* **Fiat On-Ramp**:  SendWyre provides FIAT on-ramp and and instant token swapping 
+* **Fiat On-Ramp**:  SendWyre provides FIAT on-ramp and instant token swapping 
 
 
 
