@@ -19,9 +19,33 @@ Artizen system must meet the following requirements:
 
 ---TBD--- 
 
-## Basic System Design:
+## High level system design:
 
 ![global_system_design](https://user-images.githubusercontent.com/1488156/158807645-36ff7d2c-f83b-46ab-a17f-d3ba4485c303.jpg)
+
+## Components definitions:
+
+* **Client:** Standalone NextJS app running on a NodeJS x12 and served with AWS Beanstalk.
+
+* **GraphQL API**: This service plays a central role in orchestrating the off-chain logic of the system. It protects the database by assigning user roles and calls serverless functions via data resolvers.  
+Hasura provides an open-sourced GraphQL framework and a paid cloud dashboard.
+
+* **SSL, DND and DDoS protection**: Cloudflare handles platfrom traffic and prevents potential attackers with its security layer
+
+* **Blockchain and Smart contracts**: On-chain logic runs on this chain, and smart contracts are written with Solidity. 
+
+* **Server logic**: AWS Lambda functions provide server services to the GraphQL client. 
+
+* **Database** Data is stored in an AWS RDS PostgreSQL database.  
+
+* **Images DNS**: Images for the client are stored, transformed,  cached and delivered via Cloudinary API
+
+* **Polygon Node Provider**: Alchemy RPC helps speed up blockchain queries and reliability
+
+* **User authentification and crypto wallet**: Magic.link provides simple user signups and crypto wallets without passwords.
+
+* **Fiat On-Ramp**:  SendWyre provides FIAT on-ramp and and instant token swapping 
+
 
 
 
