@@ -2,18 +2,18 @@
 Artizen system must meet the following requirements:
 
 ### Functional Requirements:
-Users should be able to participate in the NFT auctions and grants using FIAT money, ETH on the Ethereum chain and USDC in the Polygon chain.
-Users should be able to use an email to log in and use a crypto wallet.
-Auction NFT participants receive an NFT participation badge after donations.
-Grant administrators receive 10% of the grant donations.
+* Users should be able to participate in the NFT auctions and grants using FIAT money, ETH on the Ethereum chain and USDC in the Polygon chain.
+* Users should be able to use an email to log in and use a crypto wallet.
+* Auction NFT participants receive an NFT participation badge after donations.
+* Grant administrators receive 10% of the grant donations.
 
 
 ### Non-Functional Requirements:
 
-Donations are saved in the stablecoin USDC to prevent volatility in the price.
-NFT Auctions are minted on the Ethereum chain due to higher market appreciation for NFT on that chain.
-Smart contracts run on the Polygon chain to keep gas fees low.
-Client queries data from the database through a GraphQL API
+* Donations are saved in the stablecoin USDC to prevent volatility in the price.
+* NFT Auctions are minted on the Ethereum chain due to higher market appreciation for NFT on that chain.
+* Smart contracts run on the Polygon chain to keep gas fees low.
+* Client queries data from the database through a GraphQL API
 
 ### Extended Requirements:
 
