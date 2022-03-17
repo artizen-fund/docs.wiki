@@ -19,7 +19,7 @@ Artizen system must meet the following requirements:
 
 ---TBD--- 
 
-## High level system design:
+## System design diagram:
 
 ![global_system_design](https://user-images.githubusercontent.com/1488156/158807645-36ff7d2c-f83b-46ab-a17f-d3ba4485c303.jpg)
 
