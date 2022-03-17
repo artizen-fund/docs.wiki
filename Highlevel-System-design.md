@@ -11,15 +11,15 @@ Grant administrators receive 10% of the grant donations.
 ### Non-Functional Requirements:
 
 Donations are saved in the stablecoin USDC to prevent volatility in the price.
-Auction NFT are minted on the Ethereum chain due to higher market appreciation for NFT on that chain.
+NFT Auctions are minted on the Ethereum chain due to higher market appreciation for NFT on that chain.
 Smart contracts run on the Polygon chain to keep gas fees low.
 Client queries data from the database through a GraphQL API
 
-Extended Requirements:
+### Extended Requirements:
 
 ---TBD--- 
 
-Basic System Design:
+## Basic System Design:
 
 ![global_system_design](https://user-images.githubusercontent.com/1488156/158807645-36ff7d2c-f83b-46ab-a17f-d3ba4485c303.jpg)
 
