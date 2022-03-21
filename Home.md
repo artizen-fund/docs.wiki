@@ -8,5 +8,5 @@
 
 * Community-driven grants: Artizen members create, participate and decide the fund distribution. Donations to grants are matched with collected funds from the NFT auctions.
 
-Contribute reporting any inconsistency and improvement to ruben@artizen.fund and
+Contribute reporting any inconsistency and improvement to ruben@artizen.fund
 
