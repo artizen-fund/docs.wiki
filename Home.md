@@ -8,7 +8,9 @@
 
 * Community-driven grants: Artizen members create, participate and decide the fund distribution. Donations to grants are matched with collected funds from the NFT auctions.
 
-Index of this wiki:
+## Index:
+
+[High-level System design](https://github.com/artizen-fund/docs/wiki/Highlevel-System-design) 
 
 
 
