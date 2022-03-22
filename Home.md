@@ -8,6 +8,7 @@
 
 * [High-level System design](https://github.com/artizen-fund/docs/wiki/Highlevel-System-design) 
 * [NFT auctions design](https://github.com/artizen-fund/docs/wiki/NFT-auctions)
+* [Community driven grants](https://github.com/artizen-fund/docs/wiki/Community-driven-grants)
 
 
 
