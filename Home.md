@@ -7,7 +7,7 @@
 ## Index:
 
 * [High-level System design](https://github.com/artizen-fund/docs/wiki/Highlevel-System-design) 
-* [NFT auctions](https://github.com/artizen-fund/docs/wiki/NFT-auctions)
+* [NFT auctions design](https://github.com/artizen-fund/docs/wiki/NFT-auctions)
 
 
 
