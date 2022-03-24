@@ -1,1 +1,1 @@
-Contribute reporting any inconsistency and improvement to admin@artizen.fund
+Report any inconsistency and improvement to admin@artizen.fund
