@@ -8,9 +8,9 @@ Artizen is a complex system and evolves rapidly. This documentation may not have
 
 ## Index
 
-* [1.High-level system design](https://github.com/artizen-fund/docs/wiki/1.-Highlevel-System-design) 
-* [NFT auctions design](https://github.com/artizen-fund/docs/wiki/NFT-auctions)
-* [Community-driven grants](https://github.com/artizen-fund/docs/wiki/Community-driven-grants)
+* [High-level system design](https://github.com/artizen-fund/docs/wiki/1.-Highlevel-System-design) 
+* [NFT auctions](https://github.com/artizen-fund/docs/wiki/2.-NFT-auctions)
+* [Community driven grants](https://github.com/artizen-fund/docs/wiki/3.-Community-driven-grants)
 
 
 
