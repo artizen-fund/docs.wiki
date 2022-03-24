@@ -1,3 +1,4 @@
+## Database Design
 ### A few observations about the nature of the data we will store:
 
 *  Artizen data is stored in contract states on Polygon Chain and PostgreSQL Database. 
@@ -7,6 +8,11 @@
    *  Token governance distribution
    *  Users' funds
    *  Platform's funds        
-   *  Grants' funds administration and store
+   *  Grants' funds administration
+   *  Match Fund calculations for the grant donations
+   *  Any other sensible calculation 
+  
+
+### Database Schema:
    
 
