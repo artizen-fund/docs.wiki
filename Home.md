@@ -1,7 +1,9 @@
 
-## Welcome
-This wiki explains the high-level Artizen design structure, API, data modelling, and primary user flows. Artizen is a complex system and evolves rapidly. 
+## Welcome to Artizen Technical Docs
+This wiki intends to give a high-level Artizen design structure, API, data modelling, and primary user flows. 
 
+## Caveat
+Artizen is a complex system and evolves rapidly. This documentation may not have the most updated version.
 
 
 ## Index
