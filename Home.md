@@ -1,5 +1,6 @@
 
-![Group 1](https://user-images.githubusercontent.com/1488156/174081048-713a6d65-f373-41a8-8720-cce563f0726c.png)
+<img width="602" alt="Artizen_Logo_RGB_InverseLarge" src="https://user-images.githubusercontent.com/1488156/174081651-c71ab531-3122-483a-ae30-1b771bc8d5a9.png">
+
 
 
 ## Welcome to Artizen Technical Docs
