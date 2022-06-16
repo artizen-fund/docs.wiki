@@ -1,5 +1,6 @@
 
-![Artizen_Logo_RGB_FullColorSmall](https://user-images.githubusercontent.com/1488156/174080256-7d2f1516-4ce0-4735-afac-91ab234f34ff.png)
+![Group 1](https://user-images.githubusercontent.com/1488156/174081048-713a6d65-f373-41a8-8720-cce563f0726c.png)
+
 
 ## Welcome to Artizen Technical Docs
 This wiki intends to give a high-level Artizen design structure, API, data modelling, and primary user flows. 
