@@ -1,5 +1,5 @@
 
-<img width="602" alt="Artizen_Logo_RGB_InverseLarge" src="https://user-images.githubusercontent.com/1488156/174081651-c71ab531-3122-483a-ae30-1b771bc8d5a9.png">
+<img width="301" alt="Artizen_Logo_RGB_InverseLarge" src="https://user-images.githubusercontent.com/1488156/174081651-c71ab531-3122-483a-ae30-1b771bc8d5a9.png">
 
 
 
