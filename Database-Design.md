@@ -11,7 +11,7 @@
 
 ![Data Schema (1)](https://github.com/artizen-fund/docs/assets/1488156/7e4eb060-8c32-4e6f-aa13-5284b82436a8)
 
-You can download the schema as JSON from [Here](https://raw.githubusercontent.com/artizen-fund/artizen-frontend/main/databd-schema.json)
+You can download the schema as JSON from [here](https://raw.githubusercontent.com/artizen-fund/artizen-frontend/main/databd-schema.json)
 
 
 
